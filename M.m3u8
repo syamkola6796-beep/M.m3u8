@@ -1,0 +1,45 @@
+#EXTM3U url-tvg="https://epg.ovh/pltv.gz"
+#EXTINF:-1 tvg-id="Sky Sports F1" tvg-name="Sky Sports F1" tvg-chno="1" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1306.png" group-title="Sport - Formula 1 i Wyscigi",Sky Sports F1 (24/7 Formula 1 HD)
+https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8
+#EXTINF:-1 tvg-id="Eleven Sports 1" tvg-name="Eleven Sports 1" tvg-chno="2" tvg-logo="https://i.imgur.com/AOu4FXH.png" group-title="Sport - Formula 1 i Wyscigi",Eleven Sports 1 HD (F1 / La Liga)
+http://92.114.85.87:8002/play/a00e/index.m3u8
+#EXTINF:-1 tvg-id="Eleven Sports 2" tvg-name="Eleven Sports 2" tvg-chno="3" tvg-logo="https://i.imgur.com/bTIRgqG.png" group-title="Sport - Formula 1 i Wyscigi",Eleven Sports 2 HD (F1 / Serie A)
+http://92.114.85.87:8002/play/a00f/index.m3u8
+#EXTINF:-1 tvg-id="Eleven Sports 3" tvg-name="Eleven Sports 3" tvg-chno="4" tvg-logo="https://i.imgur.com/bWjGol4.png" group-title="Sport - Pilka Nozna",Eleven Sports 3 HD (Mecze i Sport)
+http://92.114.85.87:8002/play/a00g/index.m3u8
+#EXTINF:-1 tvg-id="Eleven Sports 4" tvg-name="Eleven Sports 4" tvg-chno="5" tvg-logo="https://i.imgur.com/SEKXaAW.png" group-title="Sport - Pilka Nozna",Eleven Sports 4 HD (Mecze i Sport)
+http://92.114.85.87:8002/play/a00h/index.m3u8
+#EXTINF:-1 tvg-id="Sky Sports Premier League" tvg-name="Sky Sports Premier League" tvg-chno="6" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png" group-title="Sport - Pilka Nozna",Sky Sports Premier League HD
+https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8
+#EXTINF:-1 tvg-id="Sky Sports Main Event" tvg-name="Sky Sports Main Event" tvg-chno="7" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1301.png" group-title="Sport - Pilka Nozna",Sky Sports Main Event HD (Live Sport)
+https://cdn.stmify.com/out/v1/SKY_SPORTS_MAIN_EVENT/index.m3u8
+#EXTINF:-1 tvg-id="Canal+ 360 sport" tvg-name="Canal+ 360 sport" tvg-chno="8" tvg-logo="https://i.imgur.com/GjppUlg.png" group-title="Sport - Pilka Nozna",CANAL+ 360 (Liga Mistrzow / Ekstraklasa)
+http://92.114.85.87:8019/play/a003/index.m3u8
+#EXTINF:-1 tvg-id="NBA TV" tvg-name="NBA TV" tvg-chno="9" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="Sport - Koszykowka",NBA TV (24/7 Koszykowka HD)
+http://23.237.104.106:8080/USA_NBA/index.m3u8
+#EXTINF:-1 tvg-id="Red Bull TV" tvg-name="Red Bull TV" tvg-chno="10" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Sport - Formula 1 i Wyscigi",Red Bull TV HD (F1 / Drift / WRC)
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1 tvg-id="RACER International" tvg-name="RACER International" tvg-chno="11" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dd4e5871-4347-49e3-9ea1-a8770ea9c518/RACER_Intl_logo_1500x1000.png" group-title="Sport - Formula 1 i Wyscigi",RACER International (Wyscigi / Bolidy 1080p)
+https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
+#EXTINF:-1 tvg-id="Motorvision" tvg-name="Motorvision" tvg-chno="12" tvg-logo="https://i.imgur.com/v4kj8pI.png" group-title="Sport - Formula 1 i Wyscigi",Motorvision HD (Supercars / Wyscigi)
+https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8
+#EXTINF:-1 tvg-id="FloRacing" tvg-name="FloRacing" tvg-chno="13" tvg-logo="https://i.imgur.com/v4kj8pI.png" group-title="Sport - Formula 1 i Wyscigi",FloRacing HD (Motorsport / Wyscigi Torowe)
+https://floracing-fast-1-us.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Sky Sports Action" tvg-name="Sky Sports Action" tvg-chno="14" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1308.png" group-title="Sport - Inne",Sky Sports Action HD (Rugby / Boks / NBA)
+https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8
+#EXTINF:-1 tvg-id="Tennis Channel" tvg-name="Tennis Channel" tvg-chno="15" tvg-logo="https://i.imgur.com/v4kj8pI.png" group-title="Sport - Inne",Tennis Channel HD (Turnieje Tenisowe Live)
+https://tce-live-samsung.amagi.tv/hls/amagi_hls_data_tce-samsungus-o-and-o_tce-samsungus/CDN/master.m3u8
+#EXTINF:-1 tvg-id="DAZN Combat" tvg-name="DAZN Combat" tvg-chno="16" tvg-logo="https://i.imgur.com/v4kj8pI.png" group-title="Sport - Walki",DAZN Combat (Boks / MMA / Klatka)
+https://dazn-combat-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PFL MMA" tvg-name="PFL MMA" tvg-chno="17" tvg-logo="https://provider-static.plex.tv/epg/cms/production/96dd0531-b500-4bd4-93ca-763cbf46defe/1500x1000_PFL_SHIELD_DARK_BG_-_Allie_Dinsmore.png" group-title="Sport - Walki",PFL MMA HD (Gale Walk MMA)
+https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
+#EXTINF:-1 tvg-id="Glory Kickboxing" tvg-name="Glory Kickboxing" tvg-chno="18" tvg-logo="https://i.imgur.com/tS7Ub7i.png" group-title="Sport - Walki",Glory Kickboxing HD (Gale K-1 / Kickboxing)
+https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="FightBox" tvg-name="FightBox" tvg-chno="19" tvg-logo="https://i.imgur.com/mRsnztA.png" group-title="Sport - Walki",FightBox HD (Sporty Walki)
+http://92.114.85.87:8003/play/a00b/index.m3u8
+#EXTINF:-1 tvg-id="Monster Jam" tvg-name="Monster Jam" tvg-chno="20" tvg-logo="https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png" group-title="Sport - Inne",Monster Jam HD (Monster Trucki / Areny)
+https://jmp2.uk/plu-65bcc9c8d77d450008b34c6b.m3u8
+#EXTINF:-1 tvg-id="Strongman Champions League" tvg-name="Strongman Champions League" tvg-chno="21" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/30ccc088-dca7-4458-ad5a-328fef06e1ca-width200-quality90.png" group-title="Sport - Inne",Strongman Champions League (Zawody Silaczy)
+https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Polsat Games" tvg-name="Polsat Games" tvg-chno="22" tvg-logo="https://i.imgur.com/ZfB77nC.png" group-title="Sport - Esport",Polsat Games HD (Esport / Gry)
+http://92.114.85.87:8003/play/a006/index.m3u8
